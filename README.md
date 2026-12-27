@@ -1,3 +1,8 @@
+# Muhammad Saad Bin Mumtaz
+
+Saad Bin Mumtaz — full-stack (MERN) developer and BSCS student at UET Lahore, Pakistan.
+Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev) · LinkedIn: [linkedin.com/in/saadbinmumtaz](https://www.linkedin.com/in/saadbinmumtaz/)
+
 <div align="center">
 
 <img src="./assets/banner.svg" alt="Saad Bin Mumtaz, Full-Stack Developer" width="100%" />
@@ -214,6 +219,10 @@ I'm working toward open source, not claiming a track record in it yet. The plan:
 
 <a href="https://www.linkedin.com/in/muhammad-saad-bin-mumtaz-1386b239b/"><img src="https://img.shields.io/badge/LinkedIn-Message_me-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
 <a href="https://github.com/saadBinMumtaz"><img src="https://img.shields.io/badge/GitHub-Follow-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" alt="GitHub" /></a>
+
+- Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev)
+- LinkedIn: [Muhammad Saad Bin Mumtaz](https://www.linkedin.com/in/saadbinmumtaz/)
+- GitHub: [saadBinMumtaz](https://github.com/saadBinMumtaz)
 
 LinkedIn is the best way to reach me.
 
