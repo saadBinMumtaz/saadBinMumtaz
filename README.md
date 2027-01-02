@@ -1,7 +1,5 @@
 # Muhammad Saad Bin Mumtaz
 
-**Saad Bin Mumtaz** is a backend focused full stack developer in Lahore, Pakistan (Node.js, PostgreSQL, React) and a BSCS student at UET Lahore.
-
 **Portfolio: [saadbinmumtaz.dev](https://saadbinmumtaz.dev)** · [Resume](https://saadbinmumtaz.dev/saadiCV.pdf) · [LinkedIn](https://www.linkedin.com/in/saadbinmumtaz/) · [Email](mailto:saad@saadbinmumtaz.dev)
 
 <div align="center">
