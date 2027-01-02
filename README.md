@@ -1,7 +1,8 @@
 # Muhammad Saad Bin Mumtaz
 
-Saad Bin Mumtaz — full-stack (MERN) developer and BSCS student at UET Lahore, Pakistan.
-Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev) · LinkedIn: [linkedin.com/in/saadbinmumtaz](https://www.linkedin.com/in/saadbinmumtaz/)
+**Saad Bin Mumtaz** is a backend focused full stack developer in Lahore, Pakistan (Node.js, PostgreSQL, React) and a BSCS student at UET Lahore.
+
+**Portfolio: [saadbinmumtaz.dev](https://saadbinmumtaz.dev)** · [Resume](https://saadbinmumtaz.dev/saadiCV.pdf) · [LinkedIn](https://www.linkedin.com/in/saadbinmumtaz/) · [Email](mailto:saad@saadbinmumtaz.dev)
 
 <div align="center">
 
@@ -14,7 +15,7 @@ Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev) · LinkedIn: [linkedin.c
 <br/>
 
 <a href="https://github.com/saadBinMumtaz"><img src="https://img.shields.io/badge/GitHub-saadBinMumtaz-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/muhammad-saad-bin-mumtaz-1386b239b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/saadbinmumtaz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Based_in-Pakistan-0d1117?style=flat-square&labelColor=0d1117&color=30363d" alt="Based in Pakistan" />
 
 </div>
@@ -23,14 +24,14 @@ Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev) · LinkedIn: [linkedin.c
 
 ## About
 
-I'm a second-year BSCS student at UET Lahore, and I work as a full-stack developer at a startup. My strongest area is Node.js and Express. On a MERN app I'm happiest on the backend side: data models, auth, and the shape of the API.
+I'm a BSCS student at UET Lahore (CGPA 3.67/4.00). From August to November 2026 I was a contract Backend Engineer at Ustadex, building PostgreSQL and Next.js APIs in a three-person team. My strongest area is Node.js and Express. On a MERN app I'm happiest on the backend side: data models, auth, and the shape of the API.
 
 Tutorials teach the happy path. I learn more from the parts that break, so I build small products, hit a wall, and then read until I understand the wall. What I want to get better at mostly sits below the framework: how data is modeled, how an API stays maintainable, how a system behaves when something fails.
 
 I'm interested in internships, remote teams, and open-source projects where I can work with people who know more than I do.
 
-- **Education:** BSCS, second year, UET Lahore
-- **Work:** Full-Stack Developer at a startup (that work is private, so it isn't listed below)
+- **Education:** BS Computer Science, UET Lahore (CGPA 3.67/4.00)
+- **Open to:** internships, part-time, project-based and remote work
 - **Strongest area:** Node.js and Express.js
 - **Also into:** system design, data structures and algorithms, open source, AI tooling
 
@@ -66,7 +67,7 @@ I'm interested in internships, remote teams, and open-source projects where I ca
     </td>
     <td valign="top">
       <b>Open source</b><br/>
-      Reading real codebases first, then small contributions.
+      5 merged pull requests across 5 repositories.
     </td>
   </tr>
 </table>
@@ -78,11 +79,11 @@ I'm interested in internships, remote teams, and open-source projects where I ca
 <table>
   <tr>
     <td width="130"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,py,c,cpp,cs,bash&theme=dark" alt="JavaScript, Python, C, C++, C#, Bash" /></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,c,cpp,cs,bash&theme=dark" alt="JavaScript, TypeScript, Python, C, C++, C#, Bash" /></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" alt="HTML, CSS, React, Tailwind CSS, Vite" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind CSS, Vite" /></td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
@@ -116,11 +117,34 @@ I'm interested in internships, remote teams, and open-source projects where I ca
 | Level | Technologies |
 | :-- | :-- |
 | Primary focus | Node.js, Express.js |
-| Working knowledge | JavaScript, React, MongoDB, PostgreSQL, pgAdmin, FastAPI, REST APIs, authentication, Git, Postman |
+| Working knowledge | JavaScript, TypeScript, Next.js, React, MongoDB, PostgreSQL, pgAdmin, FastAPI, REST APIs, authentication, Git, Postman |
 | Used in coursework and projects | Python, C, C++, C#, Bash, MySQL, PyQt5, Pandas, Matplotlib, DSA, OOP, database design |
 | Reading and practicing | System design, caching, queues, API versioning |
 
 </details>
+
+<br/>
+
+## Experience
+
+**Backend Engineer (contract), Ustadex** · Aug to Nov 2026
+- Built and tested APIs on PostgreSQL and Next.js for a data governance and analytics platform.
+- Implemented row-level formula logic for KPI calculations and improved dashboard UI.
+
+**Backend Developer Intern, Spikolabs**
+- Built REST APIs with Node.js, Express and MongoDB.
+
+<br/>
+
+## Open source
+
+| Repository | Merged contribution |
+| :-- | :-- |
+| [OrbitOS](https://github.com/codehubbers/OrbitOS/pull/155) | Cut 4 to 6 duplicate auth requests to 1 per page load |
+| [floe](https://github.com/jannskiee/floe/pull/996) | Screen readers now announce when a send is blocked |
+| [env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf/pull/270) | Added opt-in grouped schemas |
+| [testrium](https://github.com/testrium/testrium/pull/22) | First backend unit tests for tag normalisation |
+| [escape-room](https://github.com/hannahro15/classical-music-themed-escape-room/pull/211) | Fixed repository language detection |
 
 <br/>
 
@@ -143,22 +167,22 @@ I'm interested in internships, remote teams, and open-source projects where I ca
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/saadBinMumtaz/Citier-Travel-Agency">Citier Travel Agency</a></h3>
-      A travel management system in C++ with separate Admin, Employee and Customer modules.<br/><br/>
-      <sub><b>Stack:</b> C++</sub><br/>
-      <sub><b>Why it's interesting:</b> three user roles with different permissions in one codebase, which forces a clear split of responsibilities.</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://dsa-cubemaster.netlify.app/">CubeMaster</a></h3>
+      A 3D Rubik's Cube platform for 2x2 to 5x5, with three 3x3 solvers you can compare on the same scramble.<br/><br/>
+      <sub><b>Stack:</b> React, Three.js, Python</sub><br/>
+      <sub><a href="https://github.com/saadBinMumtaz/cubeMaster">Code</a></sub>
     </td>
-    <td valign="top">
-      <h3><a href="https://github.com/saadBinMumtaz/bank-heist">Bank Heist</a></h3>
-      A multi-level, story-driven game in C++ where the player works through a bank robbery mission.<br/><br/>
-      <sub><b>Stack:</b> C++</sub><br/>
-      <sub><b>Why it's interesting:</b> a good exercise in keeping state and progression organized across levels.</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://rozgar-wrapped.netlify.app/">Rozgar Wrapped</a></h3>
+      Speak your job hunt year in Urdu or English and get a shareable card deck, behind a newspaper style front page.<br/><br/>
+      <sub><b>Stack:</b> Netlify</sub><br/>
+      <sub><a href="https://github.com/saadBinMumtaz/rozgar-wrapped">Code</a></sub>
     </td>
   </tr>
 </table>
 
-More on my [repositories page](https://github.com/saadBinMumtaz?tab=repositories).
+Earlier C++ work: [Citier Travel Agency](https://github.com/saadBinMumtaz/Citier-Travel-Agency) and [Bank Heist](https://github.com/saadBinMumtaz/bank-heist). More on my [repositories page](https://github.com/saadBinMumtaz?tab=repositories).
 
 <br/>
 
@@ -185,10 +209,6 @@ More on my [repositories page](https://github.com/saadBinMumtaz?tab=repositories
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/saadBinMumtaz/saadBinMumtaz/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-I'm working toward open source, not claiming a track record in it yet. The plan: read the code of tools I already use, start with documentation and small bug fixes, and learn how maintainers review a change.
-
-<br/>
-
 ## Currently learning
 
 <details open>
@@ -199,7 +219,7 @@ I'm working toward open source, not claiming a track record in it yet. The plan:
 - **Backend engineering:** structuring Express apps so they stay readable after the third feature.
 - **API architecture:** pagination, idempotency, versioning, and error responses clients can rely on.
 - **Advanced MERN:** auth flows, state on the client, and deployment beyond localhost.
-- **Open-source workflow:** forking, branching, writing a PR that a stranger can review quickly.
+- **Open-source workflow:** writing smaller PRs that maintainers can review quickly.
 
 </details>
 
@@ -217,14 +237,14 @@ I'm working toward open source, not claiming a track record in it yet. The plan:
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/muhammad-saad-bin-mumtaz-1386b239b/"><img src="https://img.shields.io/badge/LinkedIn-Message_me-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/saadbinmumtaz/"><img src="https://img.shields.io/badge/LinkedIn-Message_me-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
 <a href="https://github.com/saadBinMumtaz"><img src="https://img.shields.io/badge/GitHub-Follow-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" alt="GitHub" /></a>
 
 - Website: [saadbinmumtaz.dev](https://saadbinmumtaz.dev)
 - LinkedIn: [Muhammad Saad Bin Mumtaz](https://www.linkedin.com/in/saadbinmumtaz/)
 - GitHub: [saadBinMumtaz](https://github.com/saadBinMumtaz)
 
-LinkedIn is the best way to reach me.
+Reach me on LinkedIn or at [saad@saadbinmumtaz.dev](mailto:saad@saadbinmumtaz.dev).
 
 <br/>
 
